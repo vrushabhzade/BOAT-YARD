@@ -1,0 +1,70 @@
+{
+  "id": 7,
+  "title": "Grand Delta",
+  "difficulty": 7,
+  "riverLength": 28,
+  "tickLimit": 3600,
+  "tiltLimit": 320000,
+  "budget": 50,
+  "lowBudget": 47,
+  "baseWind": 200,
+  "current": 1100,
+  "waves": { "amp": 140000, "k": 320, "w": 60 },
+  "roster": [
+    { "id": "elephant-1", "kind": "elephant" },
+    { "id": "cat-1", "kind": "cat" },
+    { "id": "duck-1", "kind": "duck" },
+    { "id": "duck-2", "kind": "duck" },
+    { "id": "bunny-1", "kind": "bunny" }
+  ],
+  "wanderInterval": 75,
+  "twists": {
+    "wind": {
+      "gusts": [
+        { "from": 150, "to": 450, "strength": 500 },
+        { "from": 660, "to": 900, "strength": -450 },
+        { "from": 1140, "to": 1440, "strength": 600 }
+      ]
+    },
+    "rapids": {
+      "segments": [
+        { "x0": 8, "x1": 13, "ampMul": 2, "currentAdd": 700 },
+        { "x0": 19, "x1": 24, "ampMul": 2, "currentAdd": 700 }
+      ]
+    },
+    "logs": {
+      "logs": [
+        { "spawnTick": 60, "x": 10 },
+        { "spawnTick": 420, "x": 16 },
+        { "spawnTick": 900, "x": 23 },
+        { "spawnTick": 1320, "x": 29 }
+      ]
+    }
+  },
+  "bonuses": ["cake_dry", "full_house", "speedy"],
+  "speedyTicks": 1750,
+  "referenceSolutions": {
+    "default": {
+      "v": 1,
+      "parts": [
+        { "type": "barrel", "col": 2, "row": 0 },
+        { "type": "barrel", "col": 3, "row": 0 },
+        { "type": "barrel", "col": 4, "row": 0 },
+        { "type": "barrel", "col": 5, "row": 0 },
+        { "type": "plank", "col": 1, "row": 1 },
+        { "type": "plank", "col": 2, "row": 1 },
+        { "type": "plank", "col": 3, "row": 1 },
+        { "type": "plank", "col": 4, "row": 1 },
+        { "type": "plank", "col": 5, "row": 1 }
+      ],
+      "passengers": [
+        { "id": "duck-1", "col": 1, "row": 2 },
+        { "id": "bunny-1", "col": 2, "row": 2 },
+        { "id": "cat-1", "col": 3, "row": 2 },
+        { "id": "elephant-1", "col": 4, "row": 2 },
+        { "id": "duck-2", "col": 5, "row": 2 }
+      ],
+      "name": "Delta Queen"
+    }
+  }
+}

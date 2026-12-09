@@ -1,0 +1,62 @@
+{
+  "id": 2,
+  "title": "Duck Pond",
+  "difficulty": 2,
+  "riverLength": 14,
+  "tickLimit": 2700,
+  "tiltLimit": 560000,
+  "budget": 55,
+  "lowBudget": 45,
+  "baseWind": 0,
+  "current": 900,
+  "waves": { "amp": 70000, "k": 220, "w": 45 },
+  "roster": [
+    { "id": "duck-1", "kind": "duck" },
+    { "id": "duck-2", "kind": "duck" },
+    { "id": "duck-3", "kind": "duck" },
+    { "id": "bunny-1", "kind": "bunny" }
+  ],
+  "wanderInterval": 90,
+  "twists": {
+    "wind": {
+      "gusts": [
+        { "from": 120, "to": 300, "strength": 350 },
+        { "from": 480, "to": 600, "strength": -250 },
+        { "from": 780, "to": 960, "strength": 450 }
+      ]
+    },
+    "rapids": {
+      "segments": [{ "x0": 6, "x1": 10, "ampMul": 3, "currentAdd": 500 }]
+    },
+    "logs": {
+      "logs": [
+        { "spawnTick": 60, "x": 8 },
+        { "spawnTick": 480, "x": 12 }
+      ]
+    }
+  },
+  "bonuses": ["full_house", "speedy"],
+  "speedyTicks": 820,
+  "referenceSolutions": {
+    "default": {
+      "v": 1,
+      "parts": [
+        { "type": "barrel", "col": 2, "row": 0 },
+        { "type": "barrel", "col": 3, "row": 0 },
+        { "type": "barrel", "col": 4, "row": 0 },
+        { "type": "plank", "col": 1, "row": 1 },
+        { "type": "plank", "col": 2, "row": 1 },
+        { "type": "plank", "col": 3, "row": 1 },
+        { "type": "plank", "col": 4, "row": 1 },
+        { "type": "plank", "col": 5, "row": 1 }
+      ],
+      "passengers": [
+        { "id": "duck-1", "col": 1, "row": 2 },
+        { "id": "bunny-1", "col": 3, "row": 2 },
+        { "id": "duck-2", "col": 4, "row": 2 },
+        { "id": "duck-3", "col": 5, "row": 2 }
+      ],
+      "name": "Pond Paddler"
+    }
+  }
+}

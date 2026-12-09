@@ -1,0 +1,55 @@
+{
+  "id": 1,
+  "title": "Calm Creek",
+  "difficulty": 1,
+  "riverLength": 12,
+  "tickLimit": 2700,
+  "tiltLimit": 600000,
+  "budget": 60,
+  "lowBudget": 40,
+  "baseWind": 0,
+  "current": 800,
+  "waves": { "amp": 60000, "k": 200, "w": 40 },
+  "roster": [
+    { "id": "bunny-1", "kind": "bunny" },
+    { "id": "bunny-2", "kind": "bunny" }
+  ],
+  "wanderInterval": 120,
+  "twists": {
+    "wind": {
+      "gusts": [
+        { "from": 180, "to": 360, "strength": 300 },
+        { "from": 540, "to": 660, "strength": -200 },
+        { "from": 840, "to": 1020, "strength": 400 }
+      ]
+    },
+    "rapids": {
+      "segments": [{ "x0": 5, "x1": 9, "ampMul": 3, "currentAdd": 400 }]
+    },
+    "logs": {
+      "logs": [
+        { "spawnTick": 120, "x": 7 },
+        { "spawnTick": 600, "x": 10 }
+      ]
+    }
+  },
+  "bonuses": ["full_house", "cake_dry"],
+  "referenceSolutions": {
+    "default": {
+      "v": 1,
+      "parts": [
+        { "type": "barrel", "col": 2, "row": 0 },
+        { "type": "barrel", "col": 3, "row": 0 },
+        { "type": "barrel", "col": 4, "row": 0 },
+        { "type": "plank", "col": 2, "row": 1 },
+        { "type": "plank", "col": 3, "row": 1 },
+        { "type": "plank", "col": 4, "row": 1 }
+      ],
+      "passengers": [
+        { "id": "bunny-1", "col": 2, "row": 2 },
+        { "id": "bunny-2", "col": 4, "row": 2 }
+      ],
+      "name": "Creek Hopper"
+    }
+  }
+}

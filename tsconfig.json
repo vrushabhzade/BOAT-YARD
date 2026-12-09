@@ -1,0 +1,11 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./tools/tsconfig.client.json" },
+    { "path": "./tools/tsconfig.server.json" },
+    { "path": "./tools/tsconfig.shared.json" },
+    { "path": "./tools/tsconfig.vite.json" },
+    { "path": "./tools/tsconfig.tests.json" },
+    { "path": "./tools/tsconfig.e2e.json" }
+  ]
+}

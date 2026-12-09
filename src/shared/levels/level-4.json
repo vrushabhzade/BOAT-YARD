@@ -1,0 +1,60 @@
+{
+  "id": 4,
+  "title": "Elephant Ferry",
+  "difficulty": 4,
+  "riverLength": 18,
+  "tickLimit": 3300,
+  "tiltLimit": 440000,
+  "budget": 52,
+  "lowBudget": 45,
+  "baseWind": 0,
+  "current": 1000,
+  "waves": { "amp": 110000, "k": 260, "w": 50 },
+  "roster": [
+    { "id": "elephant-1", "kind": "elephant" },
+    { "id": "bunny-1", "kind": "bunny" },
+    { "id": "bunny-2", "kind": "bunny" }
+  ],
+  "wanderInterval": 100,
+  "twists": {
+    "wind": {
+      "gusts": [
+        { "from": 120, "to": 360, "strength": 450 },
+        { "from": 600, "to": 780, "strength": -350 },
+        { "from": 960, "to": 1200, "strength": 550 }
+      ]
+    },
+    "rapids": {
+      "segments": [{ "x0": 6, "x1": 12, "ampMul": 2, "currentAdd": 600 }]
+    },
+    "logs": {
+      "logs": [
+        { "spawnTick": 60, "x": 9 },
+        { "spawnTick": 420, "x": 13 },
+        { "spawnTick": 900, "x": 17 }
+      ]
+    }
+  },
+  "bonuses": ["speedy", "cake_dry"],
+  "speedyTicks": 1150,
+  "referenceSolutions": {
+    "default": {
+      "v": 1,
+      "parts": [
+        { "type": "barrel", "col": 2, "row": 0 },
+        { "type": "barrel", "col": 3, "row": 0 },
+        { "type": "barrel", "col": 4, "row": 0 },
+        { "type": "barrel", "col": 5, "row": 0 },
+        { "type": "plank", "col": 3, "row": 1 },
+        { "type": "plank", "col": 4, "row": 1 },
+        { "type": "plank", "col": 5, "row": 1 }
+      ],
+      "passengers": [
+        { "id": "elephant-1", "col": 3, "row": 2 },
+        { "id": "bunny-1", "col": 4, "row": 2 },
+        { "id": "bunny-2", "col": 5, "row": 2 }
+      ],
+      "name": "Trunk Line"
+    }
+  }
+}

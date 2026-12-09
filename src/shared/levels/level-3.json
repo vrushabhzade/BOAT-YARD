@@ -1,0 +1,57 @@
+{
+  "id": 3,
+  "title": "Kitty Crossing",
+  "difficulty": 3,
+  "riverLength": 16,
+  "tickLimit": 3000,
+  "tiltLimit": 520000,
+  "budget": 47,
+  "lowBudget": 38,
+  "baseWind": 0,
+  "current": 900,
+  "waves": { "amp": 100000, "k": 240, "w": 50 },
+  "roster": [
+    { "id": "cat-1", "kind": "cat" },
+    { "id": "bunny-1", "kind": "bunny" },
+    { "id": "duck-1", "kind": "duck" }
+  ],
+  "wanderInterval": 100,
+  "twists": {
+    "wind": {
+      "gusts": [
+        { "from": 150, "to": 330, "strength": 400 },
+        { "from": 600, "to": 720, "strength": -300 },
+        { "from": 900, "to": 1080, "strength": 500 }
+      ]
+    },
+    "rapids": {
+      "segments": [{ "x0": 7, "x1": 12, "ampMul": 2, "currentAdd": 500 }]
+    },
+    "logs": {
+      "logs": [
+        { "spawnTick": 90, "x": 9 },
+        { "spawnTick": 540, "x": 14 }
+      ]
+    }
+  },
+  "bonuses": ["cake_dry", "full_house"],
+  "referenceSolutions": {
+    "default": {
+      "v": 1,
+      "parts": [
+        { "type": "barrel", "col": 2, "row": 0 },
+        { "type": "barrel", "col": 3, "row": 0 },
+        { "type": "barrel", "col": 4, "row": 0 },
+        { "type": "plank", "col": 2, "row": 1 },
+        { "type": "plank", "col": 3, "row": 1 },
+        { "type": "plank", "col": 4, "row": 1 }
+      ],
+      "passengers": [
+        { "id": "bunny-1", "col": 2, "row": 2 },
+        { "id": "cat-1", "col": 3, "row": 2 },
+        { "id": "duck-1", "col": 4, "row": 2 }
+      ],
+      "name": "Dry Paws"
+    }
+  }
+}

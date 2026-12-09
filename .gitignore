@@ -1,0 +1,10 @@
+node_modules
+.DS_Store
+dist
+.env
+test-results
+playwright-report
+.vitest-run*.json
+docs/boat-yard-demo.mp4
+docs/.demo-raw
+tools/record-demo.ts

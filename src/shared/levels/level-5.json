@@ -1,0 +1,62 @@
+{
+  "id": 5,
+  "title": "Breezy Bend",
+  "difficulty": 5,
+  "riverLength": 20,
+  "tickLimit": 3300,
+  "tiltLimit": 400000,
+  "budget": 57,
+  "lowBudget": 52,
+  "baseWind": 250,
+  "current": 800,
+  "waves": { "amp": 130000, "k": 280, "w": 55 },
+  "roster": [
+    { "id": "elephant-1", "kind": "elephant" },
+    { "id": "cat-1", "kind": "cat" },
+    { "id": "frog-1", "kind": "frog" }
+  ],
+  "wanderInterval": 100,
+  "twists": {
+    "wind": {
+      "gusts": [
+        { "from": 120, "to": 420, "strength": 400 },
+        { "from": 600, "to": 780, "strength": -450 },
+        { "from": 960, "to": 1260, "strength": 500 }
+      ]
+    },
+    "rapids": {
+      "segments": [{ "x0": 7, "x1": 13, "ampMul": 2, "currentAdd": 600 }]
+    },
+    "logs": {
+      "logs": [
+        { "spawnTick": 60, "x": 9 },
+        { "spawnTick": 360, "x": 14 },
+        { "spawnTick": 780, "x": 19 }
+      ]
+    }
+  },
+  "bonuses": ["cake_dry", "speedy"],
+  "speedyTicks": 1150,
+  "referenceSolutions": {
+    "default": {
+      "v": 1,
+      "parts": [
+        { "type": "barrel", "col": 2, "row": 0 },
+        { "type": "barrel", "col": 3, "row": 0 },
+        { "type": "barrel", "col": 4, "row": 0 },
+        { "type": "barrel", "col": 5, "row": 0 },
+        { "type": "plank", "col": 2, "row": 1 },
+        { "type": "plank", "col": 3, "row": 1 },
+        { "type": "plank", "col": 4, "row": 1 },
+        { "type": "plank", "col": 5, "row": 1 },
+        { "type": "sail", "col": 2, "row": 2 }
+      ],
+      "passengers": [
+        { "id": "elephant-1", "col": 3, "row": 2 },
+        { "id": "cat-1", "col": 4, "row": 2 },
+        { "id": "frog-1", "col": 5, "row": 2 }
+      ],
+      "name": "Breeze Catcher"
+    }
+  }
+}

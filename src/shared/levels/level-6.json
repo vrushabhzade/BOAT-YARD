@@ -1,0 +1,67 @@
+{
+  "id": 6,
+  "title": "Rocky Run",
+  "difficulty": 6,
+  "riverLength": 26,
+  "tickLimit": 3600,
+  "tiltLimit": 340000,
+  "budget": 49,
+  "lowBudget": 45,
+  "baseWind": 150,
+  "current": 1000,
+  "waves": { "amp": 130000, "k": 300, "w": 55 },
+  "roster": [
+    { "id": "elephant-1", "kind": "elephant" },
+    { "id": "cat-1", "kind": "cat" },
+    { "id": "duck-1", "kind": "duck" },
+    { "id": "duck-2", "kind": "duck" }
+  ],
+  "wanderInterval": 80,
+  "twists": {
+    "wind": {
+      "gusts": [
+        { "from": 180, "to": 480, "strength": 450 },
+        { "from": 720, "to": 900, "strength": -400 },
+        { "from": 1200, "to": 1500, "strength": 550 }
+      ]
+    },
+    "rapids": {
+      "segments": [
+        { "x0": 8, "x1": 12, "ampMul": 2, "currentAdd": 600 },
+        { "x0": 18, "x1": 22, "ampMul": 2, "currentAdd": 600 }
+      ]
+    },
+    "logs": {
+      "logs": [
+        { "spawnTick": 60, "x": 10 },
+        { "spawnTick": 480, "x": 16 },
+        { "spawnTick": 960, "x": 22 },
+        { "spawnTick": 1380, "x": 27 }
+      ]
+    }
+  },
+  "bonuses": ["full_house", "speedy", "cake_dry"],
+  "speedyTicks": 1750,
+  "referenceSolutions": {
+    "default": {
+      "v": 1,
+      "parts": [
+        { "type": "barrel", "col": 2, "row": 0 },
+        { "type": "barrel", "col": 3, "row": 0 },
+        { "type": "barrel", "col": 4, "row": 0 },
+        { "type": "barrel", "col": 5, "row": 0 },
+        { "type": "plank", "col": 2, "row": 1 },
+        { "type": "plank", "col": 3, "row": 1 },
+        { "type": "plank", "col": 4, "row": 1 },
+        { "type": "plank", "col": 5, "row": 1 }
+      ],
+      "passengers": [
+        { "id": "duck-1", "col": 2, "row": 2 },
+        { "id": "cat-1", "col": 3, "row": 2 },
+        { "id": "elephant-1", "col": 4, "row": 2 },
+        { "id": "duck-2", "col": 5, "row": 2 }
+      ],
+      "name": "Rock Hopper"
+    }
+  }
+}
